@@ -1,6 +1,6 @@
 # Factions and Outposts
 
-Act 2's Border Wall has two factions: the **Central Control Directorate**, which rules Neo Arc, and the Dead Zone **Resistance**, where Vulkan Gates belongs. Whose work you take tilts your reputation, and your reputation changes where you can go and how you fight.
+Act 2's Border Wall has two factions: the **Central Control Directorate**, which rules Neo Ark, and the Dead Zone **Resistance**, where Vulkan Gates belongs. Whose work you take tilts your reputation, and your reputation changes where you can go and how you fight.
 
 ## Reputation
 

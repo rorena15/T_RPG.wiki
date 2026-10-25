@@ -9,7 +9,7 @@ Combat is turn-based. You act, then the enemy counterattacks. Wrong keys, empty 
 | Main weapon attack | Q | Damage based on your weapon's power. Can crit |
 | Barricade | E | Halves this counterattack, boss learning index −4 |
 | Jam | R | Spends 2 RAM to reset the enemy's analysis (learning index) |
-| Sidearm | F | Only with the dead Neo Arc AI's sidearm. 2 RAM, breaks after two uses |
+| Sidearm | F | Only with the dead Neo Ark AI's sidearm. 2 RAM, breaks after two uses |
 | Signature skill | Z / C | Your class's signature skills, after awakening |
 | Support skill | V / B / N | Act 2. Your equipped support skills |
 | Switch target | T | Change which machine you attack when fighting several |
@@ -68,7 +68,7 @@ With the Scrap trait, in Act 2 your barricade sends part of the blocked damage b
 
 ## Bosses
 
-### Act 1: Scrab Collector
+### Act 1: Scav Collector
 
 Entering the bunker brings up the boss prep screen. Use consumables and save there before going in.
 

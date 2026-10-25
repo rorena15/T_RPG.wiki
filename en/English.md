@@ -10,7 +10,7 @@ For installation and system requirements, see the [README](https://github.com/ro
 
 | Page | Contents |
 |---|---|
-| [World](World) | Neo Arc and the Dead Zone, characters, the junkyard and the Border Wall |
+| [World](World) | Neo Ark and the Dead Zone, characters, the junkyard and the Border Wall |
 | [Getting Started](Getting-Started) | New game, your first 30 turns, starting Act 2 and first steps |
 | [Controls](Controls) | Every key for the map, combat, inventory and skill window |
 | [Exploration and Survival](Exploration-and-Survival) | The location map, zones, survival stats, searching, farming fields, events |
@@ -29,7 +29,7 @@ For installation and system requirements, see the [README](https://github.com/ro
 | | Act 1 "Stigma" | Act 2 "Gilded Livestock and Savage Liberators" |
 |---|---|---|
 | Setting | The junkyard at the edge of the Dead Zone, about 70 locations (new map every run) | The Border Wall (new map every run) |
-| Goal | Find the old underground bunker, stop the Scrab Collector and claim your first base | Take jobs between two factions and see the story through |
+| Goal | Find the old underground bunker, stop the Scav Collector and claim your first base | Take jobs between two factions and see the story through |
 | Growth | Gear and upgrades, traits built up by your choices | Levels, stat and skill points, class signature skills |
 | When you go down | Game over | Back to your last save |
 | Play time | About 90 minutes | Longer than Act 1 |
@@ -38,7 +38,7 @@ For installation and system requirements, see the [README](https://github.com/ro
 | Common | |
 |---|---|
 | Genre | Cyberpunk survival text RPG |
-| Protagonist | N-404, flagged as defective code by Neo Arc and dumped in the Dead Zone |
+| Protagonist | N-404, flagged as defective code by Neo Ark and dumped in the Dead Zone |
 | Difficulty | Easy, Normal, Hard |
 | Languages | Korean, English |
 | Platforms | Windows 10/11, macOS (Apple Silicon) |

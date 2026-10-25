@@ -44,7 +44,7 @@ After the Act 1 boss, what you do with its power core adds 3 to one trait, and t
 |---|---|
 | Overload the core and implant it into your chassis | Kinetic +3 |
 | Wire the rare earths straight into the generator | Scrap +3 |
-| Force-port the Neo Arc encryption chip to your cyberdeck | Cyber +3 |
+| Force-port the Neo Ark encryption chip to your cyberdeck | Cyber +3 |
 
 | Class | Style | Condition |
 |---|---|---|

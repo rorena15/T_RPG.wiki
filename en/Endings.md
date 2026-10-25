@@ -10,7 +10,7 @@ The state you finish Act 1 in decides the ending. Things that matter include:
 
 - Your condition after defeating the boss
 - How long it took to reach the bunker
-- How much Neo Arc's surveillance noticed you
+- How much Neo Ark's surveillance noticed you
 - What you gathered in the Dead Zone, and how much
 - How you parted ways with Vulkan Gates
 - How your three traits built up

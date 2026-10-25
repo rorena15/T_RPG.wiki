@@ -6,7 +6,7 @@ The order of events in Acts 1 and 2. Choice outcomes and twists are left out.
 
 ### Prologue
 
-Your visual sensors come back online and the central server refuses your connection. Serial number N-404 is classified as defective code and marked for disposal. You open your eyes in the junkyard, a mountain of drone carcasses and motherboard shards thrown away by Neo Arc's upper class. Your goal: search the scrap sea and take over the bunker.
+Your visual sensors come back online and the central server refuses your connection. Serial number N-404 is classified as defective code and marked for disposal. You open your eyes in the junkyard, a mountain of drone carcasses and motherboard shards thrown away by Neo Ark's upper class. Your goal: search the scrap sea and take over the bunker.
 
 ### Exploration and story sessions
 
@@ -24,9 +24,9 @@ While you wander the map, entering a new location opens a story session. There a
 
 Meeting Vulkan Gates, traders and random events mix in between.
 
-### Scrab Collector
+### Scav Collector
 
-Once you enter the bunker the ground starts shaking, and the Directorate's cleanup machine, the Scrab Collector, heads for your shelter. Use consumables and save on the prep screen, then go into the boss fight. Rules are in [Combat and Enemies](Combat-and-Enemies#act-1-scrab-collector).
+Once you enter the bunker the ground starts shaking, and the Directorate's cleanup machine, the Scav Collector, heads for your shelter. Use consumables and save on the prep screen, then go into the boss fight. Rules are in [Combat and Enemies](Combat-and-Enemies#act-1-scav-collector).
 
 ### Core choice and awakening
 

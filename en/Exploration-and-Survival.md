@@ -129,7 +129,7 @@ Act 1 events:
 |---|---|
 | Choice | Wounded Scavenger, Half-Operational Auto Turret, Dust-Covered Data Terminal, Drifting Cargo Container, Combat Drone Wreckage Pile, Anti-Personnel Mine Trap, Abandoned Scavenger Camp, Active Security Camera, Rusted Generator |
 | Outcome | Abandoned Emergency Supply Box, Broken Vending Machine, Skeleton of a Pre-Era Soldier, Master AI Periodic Broadcast, Acid Rainfall, Encrypted Radio Frequency, Fallen Pre-Era Watchtower, Radioactive Toxic Pool, Survivors' Graffiti, Unidentified Signal, Half-Destroyed Drone Wreckage |
-| Special item | Remains of a Dead Neo Arc AI (gives you a sidearm) |
+| Special item | Remains of a Dead Neo Ark AI (gives you a sidearm) |
 
 ## Story sessions
 

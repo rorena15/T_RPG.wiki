@@ -20,7 +20,7 @@ Delete `endings.json` in the game folder while the game is closed. Your save isn
 ## Act 1
 
 **I can't beat the boss no matter what.**
-The boss's HP scales with your attack, but your win rate still goes up as you get stronger. Open Vulkan Gates' forge and upgrade your main weapon, and in the fight mix barricades and jams between attacks to break its pattern learning. See [Combat and Enemies](Combat-and-Enemies#act-1-scrab-collector).
+The boss's HP scales with your attack, but your win rate still goes up as you get stronger. Open Vulkan Gates' forge and upgrade your main weapon, and in the fight mix barricades and jams between attacks to break its pattern learning. See [Combat and Enemies](Combat-and-Enemies#act-1-scav-collector).
 
 **I can't find Vulkan Gates.**
 He's somewhere different every run, but always in ruins not far from the start. After 12 turns, a smell of molten metal tells you his direction and distance in turns, and he shows up faintly on the sensor and the map.
