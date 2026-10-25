@@ -1,5 +1,7 @@
 # PROTOCOL: STIGMA 위키
 
+**한국어** · [English](Home-EN)
+
 PROTOCOL: STIGMA의 세계관, 시스템, 이야기, 결말을 정리한 위키입니다. v2.1 기준이며, 1막 「낙인」과 2막 「화려한 가축과 야만적 해방자」를 함께 다룹니다. 1막과 2막이 다른 부분은 문서마다 나눠 적었습니다.
 
 설치와 시스템 요구 사항은 [README](https://github.com/rorena15/T_RPG)를 참고해 주세요.

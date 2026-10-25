@@ -21,4 +21,21 @@
 - [저장과 설정](저장과-설정)
 - [자주 묻는 질문](자주-묻는-질문)
 
-[게임 받기](https://github.com/rorena15/T_RPG/releases/latest)
+---
+
+**[English](Home-EN)**
+- [World](World)
+- [Getting Started](Getting-Started)
+- [Controls](Controls)
+- [Exploration and Survival](Exploration-and-Survival)
+- [Combat and Enemies](Combat-and-Enemies)
+- [Growth and Classes](Growth-and-Classes)
+- [Factions and Outposts](Factions-and-Outposts)
+- [Items and Upgrades](Items-and-Upgrades)
+- [Story Flow](Story-Flow)
+- [Endings](Endings)
+- [Dynamic Narrative](Dynamic-Narrative)
+- [Saves and Settings](Saves-and-Settings)
+- [FAQ](FAQ)
+
+[게임 받기 · Download](https://github.com/rorena15/T_RPG/releases/latest)
