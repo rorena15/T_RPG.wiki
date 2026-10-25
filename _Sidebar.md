@@ -23,7 +23,7 @@
 
 ---
 
-**[English](Home-EN)**
+**[English](English)**
 - [World](World)
 - [Getting Started](Getting-Started)
 - [Controls](Controls)
